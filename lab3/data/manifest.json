@@ -1,0 +1,11 @@
+{
+  "files": {
+    "train.csv": {
+      "sha256": "cf9a40b008acdc98231fa42dc4a6d5c7292312d636e4992186e447a00d30b728"
+    },
+    "validation.csv": {
+      "sha256": "9dd970e50a918b880999e94f79a8789fa5cf986623160647766033f80f06b4f6"
+    }
+  },
+  "note": "Submission copy omits raw email text; IDs, labels and six model features are preserved."
+}

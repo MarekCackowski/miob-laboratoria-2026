@@ -1,0 +1,94 @@
+{
+  "objective": "(FP + 2 * FN) / n, averaged across 3 stratified CV folds",
+  "fn_cost_weight": 2,
+  "cv_folds": 3,
+  "trials": 8,
+  "best_value": 0.18888888888888888,
+  "best_params": {
+    "logistic_c": 0.03957006606489387,
+    "nb_threshold": 0.9463810916889023,
+    "rf_gate_threshold": 0.8572989650464752
+  },
+  "trial_results": [
+    {
+      "number": 0,
+      "state": "COMPLETE",
+      "value": 0.2111111111111111,
+      "params": {
+        "logistic_c": 0.0012494767366423647,
+        "nb_threshold": 0.42171056319080047,
+        "rf_gate_threshold": 0.9953270956320602
+      }
+    },
+    {
+      "number": 1,
+      "state": "COMPLETE",
+      "value": 0.20555555555555555,
+      "params": {
+        "logistic_c": 0.0002782884028127046,
+        "nb_threshold": 0.48136087371216335,
+        "rf_gate_threshold": 0.997510098847534
+      }
+    },
+    {
+      "number": 2,
+      "state": "COMPLETE",
+      "value": 0.19444444444444445,
+      "params": {
+        "logistic_c": 0.0009788258835751811,
+        "nb_threshold": 0.8705436636607472,
+        "rf_gate_threshold": 0.9116500229731717
+      }
+    },
+    {
+      "number": 3,
+      "state": "COMPLETE",
+      "value": 0.21666666666666667,
+      "params": {
+        "logistic_c": 0.8244177664395782,
+        "nb_threshold": 0.3222289306575943,
+        "rf_gate_threshold": 0.8794601986972469
+      }
+    },
+    {
+      "number": 4,
+      "state": "COMPLETE",
+      "value": 0.18888888888888888,
+      "params": {
+        "logistic_c": 0.03957006606489387,
+        "nb_threshold": 0.9463810916889023,
+        "rf_gate_threshold": 0.8572989650464752
+      }
+    },
+    {
+      "number": 5,
+      "state": "COMPLETE",
+      "value": 0.2,
+      "params": {
+        "logistic_c": 0.07386842168021326,
+        "nb_threshold": 0.8847747810642701,
+        "rf_gate_threshold": 0.8222265651417887
+      }
+    },
+    {
+      "number": 6,
+      "state": "COMPLETE",
+      "value": 0.2,
+      "params": {
+        "logistic_c": 0.05533596263322632,
+        "nb_threshold": 0.7162404671743446,
+        "rf_gate_threshold": 0.9835899209965983
+      }
+    },
+    {
+      "number": 7,
+      "state": "COMPLETE",
+      "value": 0.2222222222222222,
+      "params": {
+        "logistic_c": 0.00038892687360324204,
+        "nb_threshold": 0.3132924371130238,
+        "rf_gate_threshold": 0.8031001263552875
+      }
+    }
+  ]
+}

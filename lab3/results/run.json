@@ -1,0 +1,25 @@
+{
+  "model": "LogisticRegression + RandomForest -> GaussianNB",
+  "C": 0.03957006606489387,
+  "threshold": 0.9463810916889023,
+  "rf_gate_threshold": 0.8572989650464752,
+  "optimization_trials": 8,
+  "optimization_objective": "(FP + 2 * FN) / n, averaged across 3 stratified CV folds",
+  "fn_cost_weight": 2,
+  "stacking": "5-fold stratified out-of-fold probabilities; passthrough enabled",
+  "features": [
+    "free_rate",
+    "money_rate",
+    "remove_rate",
+    "exclamation_rate",
+    "dollar_rate",
+    "capital_run_mean"
+  ],
+  "training_rows": 180,
+  "validation_rows": 60,
+  "training_sha256": "cf9a40b008acdc98231fa42dc4a6d5c7292312d636e4992186e447a00d30b728",
+  "validation_sha256": "9dd970e50a918b880999e94f79a8789fa5cf986623160647766033f80f06b4f6",
+  "python": "3.12.3",
+  "scikit_learn": "1.9.1",
+  "data_redaction": "Raw email text omitted; IDs, labels and all six model features preserved."
+}
