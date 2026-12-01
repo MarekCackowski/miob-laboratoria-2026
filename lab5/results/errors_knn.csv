@@ -1,0 +1,4 @@
+image_id,image_path,label,prediction
+digit-09e2a05d6bd2,images/digit-09e2a05d6bd2.png,7,9
+digit-7043c36778f2,images/digit-7043c36778f2.png,9,4
+digit-826cb4bf68f5,images/digit-826cb4bf68f5.png,1,6

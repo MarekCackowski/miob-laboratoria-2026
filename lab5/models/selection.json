@@ -1,0 +1,5 @@
+{
+  "selected_model": "svm_rbf",
+  "selection_metric": "validation accuracy, then macro-F1",
+  "selected_candidate": "svm_rbf_c10"
+}
