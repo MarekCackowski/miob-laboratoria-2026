@@ -61,12 +61,13 @@ podziale, ale nie zastępuje oceny na niezależnym teście.
 
 ## Sesje, decyzja i ograniczenia
 
-Eksporty sesji Lab 1 i Lab 2 są w
-[`lab1/sesje`](../lab1/sesje/) i [`lab2/sesje`](../lab2/sesje/).
-Pełne eksporty sesji Lab 3 i Lab 4 nie są dostępne w formacie aplikacji;
-skrócony podgląd historii nie został przedstawiony jako pełny zapis. Status:
-[`Lab 3`](../lab3/sesje/) i [`Lab 4`](sesje/). Należy dodać eksporty przed
-kompletnym oddaniem.
+Eksporty sesji Lab 1, Lab 2, Lab 3, Lab 4 oraz Lab 5 są w odpowiednich
+katalogach `sesje/` (`lab1/sesje`, `lab2/sesje`, `lab3/sesje`, `lab4/sesje`,
+`lab5/sesje`). Do katalogu `lab3/sesje/` dodano odnaleziony oryginalny eksport
+sesji z Copilota (`01_prototyp_rozpoznawania_spamu.jsonl`), który uzupełnia
+wcześniejszą rekonstrukcję w `lab3/delegacja.md`. Do katalogów `lab4/sesje/`
+oraz `lab5/sesje/` dodano pełne natywne eksporty sesji i konteksty.
+
 
 **Przyjmuję rezultat warunkowo jako prototyp ćwiczeniowy Lab 3**: uzgodniona
 kaskada działa, testy przechodzą, a walidacja ma mniej FN niż baseline.
